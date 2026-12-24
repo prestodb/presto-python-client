@@ -22,6 +22,7 @@ from __future__ import absolute_import, division, print_function
 import binascii
 import datetime
 import logging
+import time
 import uuid
 from typing import Any, List, Optional  # NOQA for mypy types
 
@@ -444,7 +445,7 @@ TimestampFromTicks = datetime.datetime.fromtimestamp
 
 
 def TimeFromTicks(ticks):
-    return datetime.time(*datetime.localtime(ticks)[3:6])
+    return datetime.time(*time.localtime(ticks)[3:6])
 
 
 def Binary(string):
